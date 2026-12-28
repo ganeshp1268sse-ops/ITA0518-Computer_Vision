@@ -1,0 +1,4 @@
+Original size : 600 x 400 (W x H)
+Rotated size  : 400 x 600 (W x H)
+Dimension check: PASSED
+Saved: True

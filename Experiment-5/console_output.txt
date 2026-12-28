@@ -1,0 +1,4 @@
+Colour image shape: (512, 512, 3)
+Grayscale image shape : (512, 512)
+Saved to output\astronaut_gray.png : True
+Saved image identical : True

@@ -1,0 +1,3 @@
+ROI size (W x H): 120 x 140
+Pasted region matches source : True
+Remaining image unchanged: True

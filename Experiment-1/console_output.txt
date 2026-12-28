@@ -1,0 +1,4 @@
+Original image size   : 451 x 300 (W x H)
+Rotated  90 deg size : 300 x 451 (W x H)
+Rotated 180 deg size : 451 x 300 (W x H)
+Rotated 270 deg size : 300 x 451 (W x H)
