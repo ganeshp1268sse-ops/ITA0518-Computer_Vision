@@ -1,4 +1,3 @@
-Colour image shape: (512, 512, 3)
-Grayscale image shape : (512, 512)
-Saved to output\astronaut_gray.png : True
-Saved image identical : True
+Colour image shape    : (512, 512, 3) (H, W, Channels)
+Grayscale image shape : (512, 512) (H, W)
+Saved: output/astronaut_gray.jpg

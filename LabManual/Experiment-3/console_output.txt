@@ -1,0 +1,5 @@
+Original size : 451 x 300 (W x H)
+Nearest-neighbour : 902 x 600 (W x H)
+Bilinear          : 902 x 600 (W x H)
+Bicubic           : 902 x 600 (W x H)
+Saved outputs to output/ folder
