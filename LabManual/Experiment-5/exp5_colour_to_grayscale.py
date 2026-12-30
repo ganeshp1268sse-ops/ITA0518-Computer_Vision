@@ -1,27 +1,20 @@
 import cv2
 import os
 
+# Q5: Convert a colour image into grayscale and display both versions.
 img = cv2.imread('astronaut.jpg')
 if img is None:
-    raise FileNotFoundError('Input image not found')
+    raise FileNotFoundError('Input image not found: astronaut.jpg')
 
 gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
-print('Colour image shape:', img.shape)
-print('Grayscale image shape :', gray.shape)
+print(f'Colour image shape    : {img.shape} (H, W, Channels)')
+print(f'Grayscale image shape : {gray.shape} (H, W)')
+
+os.makedirs('output', exist_ok=True)
+cv2.imwrite('output/astronaut_gray.jpg', gray)
+print('Saved: output/astronaut_gray.jpg')
 
 cv2.imshow('Original Colour Image', img)
 cv2.imshow('Grayscale Image', gray)
-
-# Save to the specified location
-out_dir = 'output'
-os.makedirs(out_dir, exist_ok=True)
-out_path = os.path.join(out_dir, 'astronaut_gray.png')
-ok = cv2.imwrite(out_path, gray)
-
-# Verify the saved output
-saved = cv2.imread(out_path, cv2.IMREAD_GRAYSCALE)
-print('Saved to', out_path, ':', ok)
-print('Saved image identical :', saved is not None and (saved == gray).all())
-
 cv2.waitKey(0)
 cv2.destroyAllWindows()
