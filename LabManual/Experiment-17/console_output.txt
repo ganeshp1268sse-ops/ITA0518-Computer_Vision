@@ -1,0 +1,4 @@
+Image size        : 451x300
+Noisy image mean  : 118.96, std: 37.65
+Blurred image mean: 118.96, std: 31.45
+Observation: Gaussian smoothing reduces high-frequency noise, producing a smoother image.

@@ -1,0 +1,4 @@
+Image size: 512x512
+Foreground pixels: 78119 / 262144
+Threshold (HSV lower/upper): [5, 40, 40] / [25, 255, 255]
+Saved: output/mask.png, output/foreground.jpg

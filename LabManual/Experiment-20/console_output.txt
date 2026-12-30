@@ -1,0 +1,5 @@
+Image size: 451x300
+Kernel: 5x5 rectangular
+Foreground pixels (before): 57389
+Foreground pixels (after) : 84847
+Saved: output/binary.png, output/dilated.png
