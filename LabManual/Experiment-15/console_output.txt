@@ -1,0 +1,6 @@
+Original shape : (300, 451, 3)
+Grayscale shape: (300, 451)
+cv2.imwrite returned: True
+File exists: True
+File size  : 41023 bytes
+Verification: PASS - file created

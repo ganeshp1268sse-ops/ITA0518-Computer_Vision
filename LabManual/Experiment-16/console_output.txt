@@ -1,0 +1,5 @@
+Original: 451x300
+Rotated 90 deg: 300x451
+Resized 50%: 225x150
+Grayscale: 451x300, channels=1
+Saved outputs to output/ (rotated_90.jpg, resized_50.jpg, grayscale.jpg)

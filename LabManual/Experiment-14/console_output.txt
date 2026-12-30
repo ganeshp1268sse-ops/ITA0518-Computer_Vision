@@ -1,0 +1,4 @@
+Original  : 451 x 300 (W x H)
+90 deg    : 300 x 451 (W x H)
+270 deg   : 300 x 451 (W x H)
+Saved outputs to output/
