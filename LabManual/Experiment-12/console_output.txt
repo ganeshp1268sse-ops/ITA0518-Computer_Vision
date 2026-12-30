@@ -1,0 +1,4 @@
+Blue channel: min=254, max_freq_at=1, total_pixels=262144
+Green channel: min=240, max_freq_at=1, total_pixels=262144
+Red channel: min=62, max_freq_at=1, total_pixels=262144
+Saved: output/rgb_histogram.png

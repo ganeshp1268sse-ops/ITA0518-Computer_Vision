@@ -1,0 +1,7 @@
+Original size: 451 x 300 (W x H)
+Nearest-neighbour resized: 1804 x 1200
+Bicubic resized          : 1804 x 1200
+Sharpness (Laplacian variance) - Nearest: 62.48
+Sharpness (Laplacian variance) - Bicubic: 3.13
+Observation: Nearest-neighbour shows blocky/pixelated edges; Bicubic produces smoother gradients but can look slightly softer.
+Saved outputs to output/

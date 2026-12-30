@@ -1,0 +1,3 @@
+Original : 512x512, channels=3
+Grayscale: 512x512, channels=1
+Saved outputs to output/
