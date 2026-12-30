@@ -1,0 +1,3 @@
+Image size : 512 x 512 (W x H)
+Channels   : B=(512, 512), G=(512, 512), R=(512, 512)
+Saved outputs to output/ folder

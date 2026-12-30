@@ -1,0 +1,5 @@
+Original size : 451 x 300 (W x H)
+Half size     : 225 x 150 (W x H)
+Double size   : 902 x 600 (W x H)
+Observation: Half-size uses INTER_AREA (good for downscaling); double-size uses INTER_CUBIC (smoother upscaling).
+Saved: output/half.jpg, output/double.jpg

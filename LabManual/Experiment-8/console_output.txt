@@ -1,0 +1,4 @@
+Original size : 451 x 300 (W x H)
+Rotated 180   : 451 x 300 (W x H)
+Dimensions unchanged: True
+Saved: output/rotated_180.jpg

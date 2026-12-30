@@ -1,0 +1,4 @@
+Image loaded successfully: cat.jpg
+Width    : 451 pixels
+Height   : 300 pixels
+Channels : 3
